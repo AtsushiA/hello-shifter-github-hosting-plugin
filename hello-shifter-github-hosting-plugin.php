@@ -8,6 +8,8 @@ Version: {release version}
 Author URI: https://next-season.net/
 */
 
+defined( 'ABSPATH' ) || exit;
+
 add_filter('the_content', 'moji_changer_content_filter');
 
 function moji_changer_content_filter($content) {
